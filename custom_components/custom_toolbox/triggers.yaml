@@ -1,0 +1,22 @@
+target_state_changed:
+  target: { }
+  fields:
+    from:
+      selector:
+        text:
+          multiple: true
+    to:
+      selector:
+        text:
+          multiple: true
+    not_from:
+      selector:
+        text:
+          multiple: true
+    not_to:
+      selector:
+        text:
+          multiple: true
+    for:
+      selector:
+        duration:

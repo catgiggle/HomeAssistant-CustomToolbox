@@ -9,5 +9,11 @@
     "abort": {
       "already_configured": "Custom Toolbox jest już skonfigurowany."
     }
+  },
+  "triggers": {
+    "target_state_changed": {
+      "name": "Stan celu się zmienił",
+      "description": "Uruchamia się, gdy zmieni się stan encji z celu."
+    }
   }
 }

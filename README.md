@@ -38,9 +38,26 @@ Custom Toolbox is configured directly via the Home Assistant user interface:
 
 - Direct state and attributes modification for any entity via `set_state`
 - Support for updating entity attributes via nested `attributes` dictionary
+- State trigger platform supporting `target` selectors (`entity_id`, `label_id`, etc.) for automations
 - Automated cleanup of date-stamped ignore labels (`ignore-until-YYYY_MM_DD`)
 - Programmatic deletion of labels by name or identifier from the Home Assistant label registry
 - Lightweight integration with zero external dependencies
+
+## Triggers
+
+### `custom_toolbox.state`
+
+A state trigger identical to the standard Home Assistant state trigger, but supporting `target` selection (such as `entity_id` and `label_id`) to dynamically monitor state changes across entities matching the target.
+
+| Field        | Description                                                                              |
+|--------------|------------------------------------------------------------------------------------------|
+| `target`     | Target definition specifying `entity_id`, `label_id`, `device_id`, `area_id`, `floor_id` |
+| `attribute`  | Specific attribute to monitor for changes (optional)                                     |
+| `from`       | State/attribute value to trigger from (optional)                                         |
+| `to`         | State/attribute value to trigger to (optional)                                           |
+| `not_from`   | State/attribute value not to trigger from (optional)                                     |
+| `not_to`     | State/attribute value not to trigger to (optional)                                       |
+| `for`        | Duration for which the state must remain before triggering (optional)                    |
 
 ## Services
 

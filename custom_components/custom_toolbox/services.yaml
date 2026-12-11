@@ -1,14 +1,3 @@
-cleanup_ignore_labels:
-  name: Cleanup 'ignore-until' labels
-  description: Removes all labels starting with ignore-until-YYYY_MM_DD that are older than the specified date or malformed.
-  fields:
-    before:
-      required: false
-      description: Date threshold for label removal. Removes labels older than this date (defaults to current date).
-      example: "2026-10-15"
-      selector:
-        date:
-
 delete_label:
   name: Delete label
   description: Removes a specific label from the Home Assistant label registry by name or ID.

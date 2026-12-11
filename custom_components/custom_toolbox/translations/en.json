@@ -9,5 +9,11 @@
     "abort": {
       "already_configured": "Custom Toolbox is already configured."
     }
+  },
+  "triggers": {
+    "target_state_changed": {
+      "name": "Target state changed",
+      "description": "Triggers when entity state from target changes."
+    }
   }
 }
